@@ -60,7 +60,7 @@ Estimates differential entropy, cross-entropy and KL divergence at each latency 
 | `y` | `M × L` matrix of heartbeat-locked EEG windows (one window per row). |
 | `x` | Cell array of `Nr` reference sets, each an `M × L` matrix. |
 | `k` | Number of nearest neighbors, with `1 <= k < M`. |
-| `direction` | `1`: $D_{\mathrm{KL}}(P_Y\VertP_X)$; `2`: $D_{\mathrm{KL}}(P_X\VertP_Y)$. |
+| `direction` | `1`: $D_{\mathrm{KL}}(P_Y|P_X)$; `2`: $D_{\mathrm{KL}}(P_X|P_Y)$. |
 
 **Outputs**
 
@@ -70,7 +70,7 @@ All three outputs are `Nr × L` matrices (one row per reference regeneration). N
 | --- | --- | --- |
 | `Entropy` | $H(P_Y)$ | $H(P_X)$ |
 | `Cross` | $H(P_Y,P_X)$ | $H(P_X,P_Y)$ |
-| `KL` | $D_{\mathrm{KL}}(P_Y\VertP_X)$ | $D_{\mathrm{KL}}(P_X\VertP_Y)$ |
+| `KL` | $D_{\mathrm{KL}}(P_Y|P_X)$ | $D_{\mathrm{KL}}(P_X|P_Y)$ |
 
 The HEI profile is obtained with:
 
