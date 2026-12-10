@@ -60,7 +60,7 @@ Estimates differential entropy, cross-entropy and KL divergence at each latency 
 | `y` | `M × L` matrix of heartbeat-locked EEG windows (one window per row). |
 | `x` | Cell array of `Nr` reference sets, each an `M × L` matrix. |
 | `k` | Number of nearest neighbors, with `1 <= k < M`. |
-| `direction` | `1`: $D_{\mathrm{KL}}(P_Y|P_X)$; `2`: $D_{\mathrm{KL}}(P_X|P_Y)$. |
+| `direction` | `1`: $D_{\mathrm{KL}}(P_Y|P_X)$ ; `2`: $D_{\mathrm{KL}}(P_X|P_Y)$. |
 
 **Outputs**
 
