@@ -21,10 +21,10 @@ $$
 HEI is obtained by averaging the KL divergence estimates over $N_r$ independent selections of the reference windows, while keeping the heartbeat-locked windows fixed:
 
 $$
-\mathrm{HEI}_j(X|Y)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat{D}_{\mathrm{KL}}^{(r)}(P_{X_j}|P_{Y_j}).
+\mathrm{HEI}_j(X \Vert Y)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat{D}_{\mathrm{KL}}^{(r)}(P_{X_j} \Vert P_{Y_j}).
 $$
 
-The reverse direction, $\mathrm{HEI}_j(Y|X)$, is defined analogously. The KL divergence is estimated with a nonparametric $k$-nearest-neighbor (k-NN) estimator [1]. Both HEP and HEI are statistically validated against their respective empirical null distributions.
+The reverse direction, $\mathrm{HEI}_j(Y \Vert X)$, is defined analogously. The KL divergence is estimated with a nonparametric $k$-nearest-neighbor (k-NN) estimator [1]. Both HEP and HEI are statistically validated against their respective empirical null distributions.
 
 HEI quantifies heartbeat-associated changes in EEG amplitude distributions. It does not identify their specific statistical or physiological origin, nor distinguish neural activity from residual cardiac or other non-neural contributions.
 
@@ -89,7 +89,7 @@ $$
 $$
 
 $$
-\widehat D_{\mathrm{KL}}(P||Q)=\log\frac{M}{M-1}+\frac{1}{M}\sum_{i=1}^{M}\log\frac{\nu_{k,i}}{\rho_{k,i}}.
+\widehat D_{\mathrm{KL}}(P \Vert Q)=\log\frac{M}{M-1}+\frac{1}{M}\sum_{i=1}^{M}\log\frac{\nu_{k,i}}{\rho_{k,i}}.
 $$
 
 Here $\psi$ is the digamma function and 2 is the volume (length) of the one-dimensional unit ball. The implementation excludes non-finite logarithms separately for each estimate; an all-invalid column returns `NaN`. When these exclusions differ, the reported KL estimate need not equal `Cross - Entropy` exactly. Finite-sample KL estimates can be negative even though the theoretical divergence is nonnegative.
