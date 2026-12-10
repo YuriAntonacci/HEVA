@@ -70,7 +70,7 @@ All three outputs are `Nr × L` matrices (one row per reference regeneration). N
 | --- | --- | --- |
 | `Entropy` | $H(P_Y)$ | $H(P_X)$ |
 | `Cross` | $H(P_Y,P_X)$ | $H(P_X,P_Y)$ |
-| `KL` | $D_{\mathrm{KL}}(P_Y|P_X)$ | $D_{\mathrm{KL}}(P_X|P_Y)$ |
+| `KL` | $D_{\mathrm{KL}}(P_Y \Vert P_X)$ | $D_{\mathrm{KL}}(P_X \Vert P_Y)$ |
 
 The HEI profile is obtained with:
 
