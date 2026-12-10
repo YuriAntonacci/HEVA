@@ -89,7 +89,7 @@ $$
 $$
 
 $$
-\widehat D_{\mathrm{KL}}(P\VertQ)=\log\frac{M}{M-1}+\frac{1}{M}\sum_{i=1}^{M}\log\frac{\nu_{k,i}}{\rho_{k,i}}.
+\widehat D_{\mathrm{KL}}(P||Q)=\log\frac{M}{M-1}+\frac{1}{M}\sum_{i=1}^{M}\log\frac{\nu_{k,i}}{\rho_{k,i}}.
 $$
 
 Here $\psi$ is the digamma function and 2 is the volume (length) of the one-dimensional unit ball. The implementation excludes non-finite logarithms separately for each estimate; an all-invalid column returns `NaN`. When these exclusions differ, the reported KL estimate need not equal `Cross - Entropy` exactly. Finite-sample KL estimates can be negative even though the theoretical divergence is nonnegative.
