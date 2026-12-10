@@ -21,10 +21,10 @@ $$
 HEI is obtained by averaging the KL divergence estimates over $N_r$ independent selections of the reference windows, while keeping the heartbeat-locked windows fixed:
 
 $$
-\mathrm{HEI}_j(X\VertY)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat{D}_{\mathrm{KL}}^{(r)}(P_{X_j}\VertP_{Y_j}).
+\mathrm{HEI}_j(X|Y)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat{D}_{\mathrm{KL}}^{(r)}(P_{X_j}|P_{Y_j}).
 $$
 
-The reverse direction, $\mathrm{HEI}_j(Y\VertX)$, is defined analogously. The KL divergence is estimated with a nonparametric $k$-nearest-neighbor (k-NN) estimator [1]. Both HEP and HEI are statistically validated against their respective empirical null distributions.
+The reverse direction, $\mathrm{HEI}_j(Y|X)$, is defined analogously. The KL divergence is estimated with a nonparametric $k$-nearest-neighbor (k-NN) estimator [1]. Both HEP and HEI are statistically validated against their respective empirical null distributions.
 
 HEI quantifies heartbeat-associated changes in EEG amplitude distributions. It does not identify their specific statistical or physiological origin, nor distinguish neural activity from residual cardiac or other non-neural contributions.
 
