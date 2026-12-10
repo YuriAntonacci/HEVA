@@ -129,7 +129,7 @@ The default settings are:
 | `Nr` | 100 | Reference regenerations. |
 | `Ns` | 100 | HEI surrogate sets. |
 | `alpha` | 0.05 | Nominal pointwise significance level. |
-| `direction` | 2 | $D_{\mathrm{KL}}(P_X\VertP_Y)$. |
+| `direction` | 2 | $D_{\mathrm{KL}}(P_X \Vert P_Y)$. |
 
 For reproducible random selections, add `rng(1)` before the window sampling section. The default script does not fix a random seed. Computation time depends on the number of windows, latencies, reference regenerations and surrogate sets.
 
@@ -146,7 +146,7 @@ For HEP, the baseline-corrected mean waveform of $Y$ is compared with the lower 
 For HEI, the empirical null distribution at latency $j$ is constructed by replacing $Y$ with each surrogate set $X'_q$:
 
 $$
-\mathrm{HEI}_j(X\VertX'_q)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat D_{\mathrm{KL}}^{(r)}(P_{X_j}\VertP_{X'_{q,j}}).
+\mathrm{HEI}_j(X \Vert X'_q)=\frac{1}{N_r}\sum_{r=1}^{N_r}\widehat D_{\mathrm{KL}}^{(r)}(P_{X_j} \Vert P_{X'_{q,j}}).
 $$
 
 The observed HEI is considered significant when it exceeds the $100(1-\alpha)$-th percentile of the surrogate distribution. Unlike HEP, HEI is not baseline-corrected.
